@@ -1,0 +1,14 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/calendar/page": "/calendar",
+  "/dashboard/page": "/dashboard",
+  "/exercise-library/page": "/exercise-library",
+  "/favicon.ico/route": "/favicon.ico",
+  "/focus/page": "/focus",
+  "/page": "/",
+  "/profile/page": "/profile",
+  "/progress/page": "/progress",
+  "/settings/page": "/settings",
+  "/workout-builder/page": "/workout-builder"
+}
